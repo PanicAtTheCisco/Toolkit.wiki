@@ -52,8 +52,6 @@
 * https://samcurry.net/blog/
 * https://connormcgarr.github.io/
 * https://speakerdeck.com/s1r1us/electrovolt-pwning-popular-desktop-apps-while-uncovering-new-attack-surface-on-electron
-### Physical Security
-* https://www.hooligankeys.com/
 ### MITRE
 * https://attack.mitre.org/
 * https://mitre-attack.github.io/attack-navigator/
