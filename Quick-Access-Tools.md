@@ -1,3 +1,4 @@
+### These get their own section as I use these on a somewhat regular basis
 * https://gtfobins.github.io/
 * https://lolbas-project.github.io/#
 * https://gchq.github.io/CyberChef/
