@@ -31,3 +31,4 @@
 ### Misc.
 * https://osintframework.com/
 * https://sn0int.com/
+* https://web-check.xyz/
