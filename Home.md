@@ -1,5 +1,5 @@
 # Welcome to my Cybersecurity Toolkit!
-## This is the Table of Contents to navigate around from.
+## Table of Contents
 
 ### [Quick Access Tools](https://github.com/PanicAtTheCisco/Toolkit/wiki/Quick-Access-Tools)
 ### [OSINT Services](https://github.com/PanicAtTheCisco/Toolkit/wiki/OSINT-Services)
